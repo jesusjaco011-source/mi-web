@@ -1,4 +1,4 @@
-# elquelloranomama — experiencias digitales
+# nolloranomama — experiencias digitales
 
 Landing page estática, responsive y accesible construida con HTML, CSS y JavaScript vanilla. No requiere servidor, backend ni dependencias de build.
 
@@ -23,6 +23,10 @@ Luego visita `http://localhost:8080`.
 4. Guarda y despliega.
 
 El proyecto incluye `_headers` y `_redirects` en la raíz; Cloudflare Pages los aplica automáticamente. No necesita variables de entorno.
+
+## Protección defensiva
+
+`_headers` aplica Content Security Policy, HTTPS estricto, protección contra clickjacking, MIME sniffing, permisos innecesarios y caché de activos. La web es estática: el formulario muestra una confirmación local y no transmite datos porque no existe un backend.
 
 ## Estructura
 
