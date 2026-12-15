@@ -18,12 +18,12 @@ siteNav?.querySelectorAll('a').forEach((link) => link.addEventListener('click', 
 
 window.addEventListener('scroll', () => header?.classList.toggle('scrolled', window.scrollY > 12), { passive: true });
 
-const savedTheme = localStorage.getItem('lumen-theme');
+const savedTheme = localStorage.getItem('elquelloranomama-theme');
 if (savedTheme === 'dark') document.documentElement.dataset.theme = 'dark';
 themeToggle?.addEventListener('click', () => {
   const dark = document.documentElement.dataset.theme === 'dark';
   document.documentElement.dataset.theme = dark ? 'light' : 'dark';
-  localStorage.setItem('lumen-theme', dark ? 'light' : 'dark');
+  localStorage.setItem('elquelloranomama-theme', dark ? 'light' : 'dark');
   themeToggle.setAttribute('aria-label', dark ? 'Activar modo oscuro' : 'Activar modo claro');
 });
 

@@ -1,4 +1,4 @@
-# Lumen — experiencias digitales
+# elquelloranomama — experiencias digitales
 
 Landing page estática, responsive y accesible construida con HTML, CSS y JavaScript vanilla. No requiere servidor, backend ni dependencias de build.
 
